@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusTask — Мобильді + Сайт</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background: #f0f2f5;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 50px;
+      color: #111;
+    }
+
+    /* ---------- Мобильді телефон ---------- */
+    .phone {
+      width: 360px;
+      height: 640px;
+      border: 12px solid #111;
+      border-radius: 30px;
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 10px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ---------- Сайт рамкасы ---------- */
+    .desktop {
+      width: 1000px;
+      border: 2px solid #111;
+      border-radius: 8px;
+      background: #fff;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ---------- Тақырыптар ---------- */
+    .screen-title {
+      font-weight: bold;
+      font-size: 14px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .h1 {
+      font-size: 26px;
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .h2 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .body {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- Батырмалар ---------- */
+    .button {
+      padding: 10px;
+      font-weight: bold;
+      width: 100%;
+      text-align: center;
+      margin-bottom: 10px;
+      cursor: pointer;
+      border: none;
+    }
+
+    .primary {
+      background: #3498db;
+      color: #fff;
+    }
+
+    .secondary {
+      background: #2ecc71;
+      color: #fff;
+    }
+
+    /* ---------- Input ---------- */
+    .input {
+      padding: 8px;
+      border: 2px solid #111;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    .input::placeholder {
+      color: #888;
+    }
+
+    /* ---------- Card ---------- */
+    .card {
+      border: 2px solid #111;
+      padding: 12px;
+      border-radius: 6px;
+      background: #f9f9f9;
+      margin-bottom: 10px;
+    }
+
+    .card-title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .card-subtitle {
+      font-size: 12px;
+      color: #555;
+    }
+
+    /* ---------- Мобильді навигация ---------- */
+    .nav {
+      display: flex;
+      gap: 5px;
+      margin-top: auto;
+      border-top: 2px solid #111;
+      padding-top: 10px;
+    }
+
+    .nav-item {
+      flex: 1;
+      padding: 8px;
+      border: 2px solid #111;
+      text-align: center;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    /* ---------- Сайт навигация ---------- */
+    .desktop-nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .desktop-nav-item {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      border: 2px solid #111;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* ---------- Grid for site cards ---------- */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= Мобильді экрандар ================= -->
+  <div class="phone">
+    <div class="screen-title">Басты экран</div>
+    <div class="h1">CampusTask</div>
+    <div class="input" placeholder="Іздеу..."></div>
+    <div class="card">
+      <div class="card-title">Курс 1</div>
+      <div class="card-subtitle">Қысқаша ақпарат</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Курс 2</div>
+      <div class="card-subtitle">Қысқаша ақпарат</div>
+    </div>
+    <div class="button primary">Жаңа тапсырма</div>
+    <div class="nav">
+      <div class="nav-item">Басты</div>
+      <div class="nav-item">Тапсырмалар</div>
+      <div class="nav-item">Профиль</div>
+    </div>
+  </div>
+
+  <div class="phone">
+    <div class="screen-title">Толық ақпарат</div>
+    <div class="h2">Тапсырма 1 толық ақпарат</div>
+    <div class="body">Мәтіндік сипаттама: не істеу керек, уақыт, бағалау...</div>
+    <div class="button primary">Тапсырыс беру</div>
+  </div>
+
+  <div class="phone">
+    <div class="screen-title">Тізім / Каталог</div>
+    <div class="card">
+      <div class="card-title">Тапсырма 1</div>
+      <div class="card-subtitle">Қысқаша ақпарат</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Тапсырма 2</div>
+      <div class="card-subtitle">Қысқаша ақпарат</div>
+    </div>
+  </div>
+
+  <div class="phone">
+    <div class="screen-title">Әрекет экраны</div>
+    <div class="h2">Тапсырма жасау</div>
+    <input class="input" placeholder="Тапсырма атауы">
+    <input class="input" placeholder="Қысқаша сипаттама">
+    <div class="button primary">Сақтау</div>
+  </div>
+
+  <div class="phone">
+    <div class="screen-title">Растау экраны</div>
+    <div class="h2">Сәтті сақталды!</div>
+    <div class="body">Тапсырма жүйеге қосылды</div>
+    <div class="button secondary">Басты бетке</div>
+  </div>
+
+  <div class="phone">
+    <div class="screen-title">Профиль</div>
+    <div class="body">Пайдаланушы: Айжан, Студент</div>
+    <div class="button primary">Редактировать профиль</div>
+  </div>
+
+  <!-- ================= Сайт экрандары ================= -->
+  <div class="desktop">
+    <div class="screen-title">Сайт — Басты бет</div>
+    <div class="desktop-nav">
+      <div class="desktop-nav-item">Басты</div>
+      <div class="desktop-nav-item">Тапсырмалар</div>
+      <div class="desktop-nav-item">Профиль</div>
+    </div>
+    <div class="input" placeholder="Іздеу..."></div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Курс 1</div>
+        <div class="card-subtitle">Қысқаша ақпарат</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Курс 2</div>
+        <div class="card-subtitle">Қысқаша ақпарат</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="desktop">
+    <div class="screen-title">Сайт — Тізім / Каталог</div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-title">Тапсырма 1</div>
+        <div class="card-subtitle">Қысқаша ақпарат</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Тапсырма 2</div>
+        <div class="card-subtitle">Қысқаша ақпарат</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="desktop">
+    <div class="screen-title">Сайт — Толық ақпарат</div>
+    <div class="h2">Тапсырма 1 толық ақпарат</div>
+    <div class="body">Мәтіндік сипаттама: не істеу керек, уақыт, бағалау...</div>
+    <div class="button primary">Тапсырыс беру</div>
+  </div>
+
+  <div class="desktop">
+    <div class="screen-title">Сайт — Әрекет экраны</div>
+    <input class="input" placeholder="Тапсырма атауы">
+    <input class="input" placeholder="Қысқаша сипаттама">
+    <div class="button primary">Сақтау</div>
+  </div>
+
+  <div class="desktop">
+    <div class="screen-title">Сайт — Растау / Нәтиже</div>
+    <div class="h2">Сәтті сақталды!</div>
+    <div class="body">Тапсырма жүйеге қосылды</div>
+    <div class="button secondary">Басты бетке</div>
+  </div>
+
+</body>
+
+</html>
